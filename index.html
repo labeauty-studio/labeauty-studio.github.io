@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LA BEAUTY STUDIO · Bundang Migeum</title>
+<meta name="description" content="LA BEAUTY STUDIO — private 1:1 aesthetic studio in Bundang Migeum, Korea (since 2016). Menu, prices and booking links.">
+<meta name="theme-color" content="#FAF7F2">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LA BEAUTY STUDIO">
+<meta property="og:title" content="LA BEAUTY STUDIO · Bundang Migeum">
+<meta property="og:description" content="Private 1:1 aesthetic studio in Bundang Migeum, Korea (since 2016). Menu, prices and booking links.">
+<meta name="twitter:card" content="summary">
+<style>
+  :root{
+    --bg:#FAF7F2;
+    --ink:#2C2621;
+    --accent:#A87248;
+    --accent-deep:#8E5E3A;
+    --card:#FFFFFF;
+    --line:#E0D6CA;
+    --line-soft:#F1E9E0;
+    --muted:#7C6F63;
+    --tint:#F6EEE5;
+    --radius:2px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Malgun Gothic",sans-serif;
+    font-size:15px;
+    line-height:1.6;
+    letter-spacing:.01em;
+    overflow-wrap:break-word;
+  }
+  .page{
+    max-width:600px;
+    margin:0 auto;
+    padding:38px 20px 42px;
+    padding-bottom:calc(42px + env(safe-area-inset-bottom));
+  }
+  .site-head{text-align:center;padding:6px 0 0}
+  .brand-rule{width:34px;height:1px;background:var(--accent);opacity:.55;margin:0 auto 20px}
+  .wordmark{
+    font-family:Georgia,"Times New Roman","Nanum Myeongjo",serif;
+    font-weight:400;
+    font-size:clamp(21px,6vw,28px);
+    line-height:1.25;
+    letter-spacing:.24em;
+    text-indent:.24em;
+    margin:0 0 10px;
+  }
+  .subline{
+    margin:0;
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .lang-switch{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:3px;
+    margin:24px 0 26px;
+    padding:4px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:999px;
+  }
+  .lang-switch button{
+    appearance:none;
+    -webkit-appearance:none;
+    border:0;
+    background:transparent;
+    color:var(--muted);
+    font:inherit;
+    font-size:12.5px;
+    letter-spacing:.02em;
+    padding:9px 2px;
+    min-height:42px;
+    border-radius:999px;
+    cursor:pointer;
+    transition:background .18s ease,color .18s ease;
+  }
+  .lang-switch button:hover{color:var(--ink)}
+  .lang-switch button[aria-pressed="true"]{
+    background:var(--accent);
+    color:#FFFFFF;
+    font-weight:600;
+  }
+  .lang-switch button:focus-visible,
+  .btn:focus-visible{
+    outline:1.5px solid var(--accent-deep);
+    outline-offset:2px;
+  }
+  #content{animation:fade .26s ease both}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  .actions{display:flex;flex-direction:column;gap:9px}
+  .btn{
+    display:flex;
+    align-items:center;
+    gap:11px;
+    padding:15px 17px;
+    min-height:52px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    color:var(--ink);
+    font-size:14.5px;
+    font-weight:500;
+    line-height:1.4;
+    text-decoration:none;
+    transition:border-color .18s ease,background .18s ease,transform .12s ease;
+  }
+  .btn svg{width:19px;height:19px;flex:none;stroke:currentColor;fill:none;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
+  .btn .label{flex:1;min-width:0}
+  .btn .arrow{font-size:12px;opacity:.4;line-height:1}
+  .btn:hover{border-color:var(--accent)}
+  .btn:active{transform:translateY(1px)}
+  .btn.primary{
+    background:var(--accent);
+    border-color:var(--accent);
+    color:#FFFFFF;
+    font-weight:600;
+    box-shadow:0 6px 16px -10px rgba(168,114,72,.7);
+  }
+  .btn.primary:hover{background:var(--accent-deep);border-color:var(--accent-deep)}
+  .btn.primary .arrow{opacity:.75}
+  .intro{
+    margin:22px 4px 0;
+    text-align:center;
+    font-size:12.5px;
+    line-height:1.75;
+    color:var(--muted);
+  }
+  .section{margin-top:34px}
+  .section-head{display:flex;align-items:center;gap:12px;margin:0 0 14px}
+  .section-title{
+    margin:0;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:12.5px;
+    font-weight:400;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--accent);
+    white-space:nowrap;
+  }
+  .section-rule{flex:1;height:1px;background:var(--line)}
+  .event{
+    position:relative;
+    background:var(--tint);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:20px 18px 18px;
+    text-align:center;
+    margin-bottom:12px;
+  }
+  .event::before{
+    content:"";
+    position:absolute;
+    top:8px;left:8px;right:8px;bottom:8px;
+    border:1px solid rgba(168,114,72,.22);
+    pointer-events:none;
+  }
+  .event .eyebrow{
+    display:block;
+    font-size:10px;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:var(--accent);
+    margin-bottom:7px;
+  }
+  .event .event-title{
+    display:block;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:16.5px;
+    line-height:1.45;
+    letter-spacing:.01em;
+    margin:0;
+  }
+  .event .event-note{
+    display:block;
+    margin-top:6px;
+    font-size:11.5px;
+    color:var(--muted);
+  }
+  .menu{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:4px 18px;
+  }
+  .cat{padding:18px 0 8px}
+  .cat + .cat{border-top:1px solid var(--line-soft)}
+  .cat-title{
+    margin:0 0 10px;
+    font-size:10.5px;
+    font-weight:600;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .item{padding:12px 0}
+  .item + .item{border-top:1px solid var(--line-soft)}
+  .item-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px 12px;flex-wrap:wrap}
+  .item-name{font-size:15px;font-weight:600;line-height:1.45;min-width:0}
+  .item-price{
+    font-size:15px;
+    font-weight:600;
+    white-space:nowrap;
+    font-variant-numeric:tabular-nums;
+    letter-spacing:.01em;
+  }
+  .item-foot{display:flex;align-items:baseline;justify-content:space-between;gap:2px 12px;margin-top:3px;flex-wrap:wrap}
+  .item-meta{font-size:11.5px;line-height:1.55;color:var(--muted);min-width:0}
+  .item-meta:empty{display:none}
+  .item-pass{
+    font-size:11.5px;
+    white-space:nowrap;
+    color:var(--accent);
+    font-variant-numeric:tabular-nums;
+    text-align:right;
+    margin-left:auto;
+  }
+  .price-note{
+    margin:11px 2px 0;
+    font-size:11px;
+    color:var(--muted);
+    letter-spacing:.02em;
+  }
+  .info{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:6px 18px;
+  }
+  .info-row{display:grid;grid-template-columns:74px 1fr;gap:10px;padding:14px 0}
+  .info-row + .info-row{border-top:1px solid var(--line-soft)}
+  .info-label{
+    font-size:10px;
+    font-weight:600;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--accent);
+    padding-top:3px;
+  }
+  .info-value{font-size:13.5px;line-height:1.65}
+  .info-value .sub{display:block;font-size:11.5px;color:var(--muted);margin-top:2px}
+  .info-value.brand{font-family:Georgia,"Times New Roman",serif;letter-spacing:.02em}
+  .site-foot{
+    margin-top:38px;
+    text-align:center;
+    font-size:10.5px;
+    line-height:1.9;
+    letter-spacing:.1em;
+    color:var(--muted);
+  }
+  .site-foot .mark{
+    display:block;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:10.5px;
+    letter-spacing:.2em;
+    color:var(--ink);
+    margin-bottom:4px;
+  }
+  .noscript{
+    max-width:600px;
+    margin:0 auto;
+    padding:0 20px 40px;
+    font-size:13px;
+    color:var(--muted);
+  }
+  @media (max-width:380px){
+    .page{padding-left:16px;padding-right:16px}
+    .subline{font-size:9.5px;letter-spacing:.07em}
+    .wordmark{letter-spacing:.18em;text-indent:.18em}
+    .menu,.info{padding-left:15px;padding-right:15px}
+    .item-name,.item-price{font-size:14.5px}
+    .info-row{grid-template-columns:62px 1fr;gap:8px}
+  }
+  @media (min-width:640px){
+    .page{max-width:620px;padding:56px 28px 60px;padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+    .wordmark{font-size:29px}
+    .intro{font-size:13px}
+    .item-name,.item-price{font-size:15.5px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    #content{animation:none}
+    .btn,.lang-switch button{transition:none}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="site-head">
+    <div class="brand-rule" aria-hidden="true"></div>
+    <h1 class="wordmark">LA BEAUTY STUDIO</h1>
+    <p class="subline">Private 1:1 Aesthetic · Bundang Migeum (Since 2016)</p>
+  </header>
+
+  <div class="lang-switch" id="langSwitch" role="group" aria-label="Language">
+    <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
+    <button type="button" data-lang="en" aria-pressed="true">English</button>
+    <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+    <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+  </div>
+
+  <main id="content"></main>
+
+  <footer class="site-foot">
+    <span class="mark">LA BEAUTY STUDIO</span>
+    <span id="footerNote">Bundang Migeum, Korea · Since 2016</span>
+  </footer>
+</div>
+
+<noscript>
+  <div class="noscript">
+    <p><strong>LA BEAUTY STUDIO</strong> — Private 1:1 Aesthetic · Bundang Migeum, Korea · Since 2016</p>
+    <p>115, 215 Migeum-ro, Bundang-gu, Seongnam-si, Gyeonggi-do, Korea (5 min walk from Migeum Station Exit 1, Cheongsol Maeul Complex 8, commercial wing)<br>
+    Mon – Sat 10:00 – 22:00 · Closed Sundays · By appointment only</p>
+    <p>Book via Instagram DM <a href="https://www.instagram.com/labeauty.studio_lb/">@labeauty.studio_lb</a></p>
+  </div>
+</noscript>
+
+<script>
+(function () {
+  "use strict";
+
+  var LINKS = {
+    naver: "https://m.place.naver.com/place/1644579159/ticket",
+    instagram: "https://www.instagram.com/labeauty.studio_lb/",
+    blog: "https://blog.naver.com/labeauty_studio",
+    map: "https://map.naver.com/p/search/%EB%9D%BC%EB%B7%B0%ED%8B%B0%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4",
+    mapPath: "https://map.naver.com/p/search/%EB%9D%BC%EB%B7%B0%ED%8B%B0%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4"
+  };
+
+  function facial(opt) {
+    return [
+      { name: opt.f.name, en: "Basic Facial", min: 60, single: 80000, first: 40000, pass: 690000 },
+      { name: opt.s.name, en: "Special Facial", min: 70, single: 100000, first: 50000, pass: 790000 },
+      { name: opt.p.name, en: "Premium Contour Facial", min: 80, single: 200000, first: 100000, pass: 1500000 }
+    ];
+  }
+
+  var I18N = {
+    ko: {
+      title: "라뷰티스튜디오 | LA BEAUTY STUDIO",
+      intro: "분당 미금의 1:1 프라이빗 에스테틱. 2016년부터 탈라(프랑스)와 디에고 달라팔마(이탈리아)로 얼굴과 바디를 관리합니다.",
+      actions: [
+        { icon: "calendar", label: "네이버 예약하기", href: LINKS.naver, primary: true },
+        { icon: "instagram", label: "인스타그램 DM 문의", href: LINKS.instagram },
+        { icon: "pen", label: "라뷰티 블로그", href: LINKS.blog },
+        { icon: "pin", label: "네이버 지도 길찾기", href: LINKS.map }
+      ],
+      event: { eyebrow: "FIRST VISIT EVENT", title: "페이셜 케어 1회 50% 할인", note: "첫 방문 고객 한정" },
+      menuTitle: "메뉴 & 가격",
+      cats: [
+        { title: "페이셜 케어", items: facial({
+          f: { name: "베이직 페이스" }, s: { name: "스페셜 페이스" }, p: { name: "프리미엄 윤곽관리" }
+        }) },
+        { title: "앰플 케어", items: [
+          { name: "프리미엄 앰플관리", en: "Premium Ampoule Care", single: 200000, pass: 1500000 }
+        ] },
+        { title: "바디 케어", items: [
+          { name: "베이직 바디 케어", en: "Basic Body Care", min: 40, single: 59000, pass: 490000 },
+          { name: "스페셜 바디 케어", en: "Special Body Care", min: 60, single: 89000, pass: 690000 }
+        ] },
+        { title: "웨딩 케어", items: [
+          { name: "웨딩 시그니처", en: "Wedding Signature", min: 120, single: 300000, pass: 2500000 }
+        ] }
+      ],
+      labels: { single: "1회", pass: "10회 회원권", first: "첫 방문", min: "분" },
+      note: "가격은 모두 원화(KRW) 기준입니다.",
+      infoTitle: "매장 안내",
+      info: {
+        addressLabel: "주소",
+        address: "경기도 성남시 분당구 미금로 215 115호",
+        addressSub: "미금역 1번 출구 도보 5분 · 청솔마을 8단지 상가동",
+        hoursLabel: "영업시간",
+        hours: "월–토 10:00 – 22:00",
+        hoursSub: "일요일 휴무 · 100% 예약제",
+        brandsLabel: "주력 브랜드",
+        brands: "THALAC (France) · Diego dalla Palma (Italy)"
+      },
+      footer: "분당 미금 · 2016년부터"
+    },
+    en: {
+      title: "LA BEAUTY STUDIO · Bundang Migeum",
+      intro: "A private 1:1 aesthetic studio in Bundang, Migeum. Since 2016, we care for face and body with THALAC (France) and Diego dalla Palma (Italy).",
+      actions: [
+        { icon: "instagram", label: "Book via Instagram DM (@labeauty.studio_lb)", href: LINKS.instagram, primary: true },
+        { icon: "pin", label: "Naver Map", href: LINKS.map },
+        { icon: "pen", label: "Blog Guide", href: LINKS.blog }
+      ],
+      event: { eyebrow: "FIRST VISIT EVENT", title: "50% OFF your first facial care", note: "For first-time guests" },
+      menuTitle: "Menu & Price",
+      cats: [
+        { title: "Facial Care", items: facial({
+          f: { name: "Basic Facial" }, s: { name: "Special Facial" }, p: { name: "Premium Contour Facial" }
+        }) },
+        { title: "Ampoule Care", items: [
+          { name: "Premium Ampoule Care", en: "Premium Ampoule Care", single: 200000, pass: 1500000 }
+        ] },
+        { title: "Body Care", items: [
+          { name: "Basic Body Care", en: "Basic Body Care", min: 40, single: 59000, pass: 490000 },
+          { name: "Special Body Care", en: "Special Body Care", min: 60, single: 89000, pass: 690000 }
+        ] },
+        { title: "Wedding Care", items: [
+          { name: "Wedding Signature", en: "Wedding Signature", min: 120, single: 300000, pass: 2500000 }
+        ] }
+      ],
+      labels: { single: "Single", pass: "10-Session Pass", first: "1st Visit", min: " min" },
+      note: "All prices are in Korean Won (KRW).",
+      infoTitle: "Visit Us",
+      info: {
+        addressLabel: "Address",
+        address: "115, 215 Migeum-ro, Bundang-gu, Seongnam-si, Gyeonggi-do, Korea",
+        addressSub: "5 min walk from Migeum Station Exit 1 · Cheongsol Maeul Complex 8, commercial wing",
+        hoursLabel: "Hours",
+        hours: "Mon – Sat 10:00 – 22:00",
+        hoursSub: "Closed on Sundays · By appointment only (100% reservation)",
+        brandsLabel: "Brands",
+        brands: "THALAC (France) · Diego dalla Palma (Italy)"
+      },
+      footer: "Bundang Migeum, Korea · Since 2016"
+    },
+    ja: {
+      title: "LA BEAUTY STUDIO · 盆唐(プンダン) ミグム",
+      intro: "盆唐・ミグムの1:1プライベートエステティック。2016年より、THALAC(フランス)とDiego dalla Palma(イタリア)でフェイシャルとボディのケアを行っています。",
+      actions: [
+        { icon: "instagram", label: "Instagram DMで予約 (@labeauty.studio_lb)", href: LINKS.instagram, primary: true },
+        { icon: "pin", label: "Naver マップ", href: LINKS.map },
+        { icon: "pen", label: "ブログガイド", href: LINKS.blog }
+      ],
+      event: { eyebrow: "FIRST VISIT EVENT", title: "フェイシャルケア 1回 50% OFF", note: "初めてご来店のお客様限定" },
+      menuTitle: "メニュー・料金",
+      cats: [
+        { title: "フェイシャルケア", items: facial({
+          f: { name: "ベーシックフェイス" }, s: { name: "スペシャルフェイス" }, p: { name: "プレミアム輪郭ケア" }
+        }) },
+        { title: "アンプルケア", items: [
+          { name: "プレミアムアンプルケア", en: "Premium Ampoule Care", single: 200000, pass: 1500000 }
+        ] },
+        { title: "ボディケア", items: [
+          { name: "ベーシックボディケア", en: "Basic Body Care", min: 40, single: 59000, pass: 490000 },
+          { name: "スペシャルボディケア", en: "Special Body Care", min: 60, single: 89000, pass: 690000 }
+        ] },
+        { title: "ウェディングケア", items: [
+          { name: "ウェディングシグネチャー", en: "Wedding Signature", min: 120, single: 300000, pass: 2500000 }
+        ] }
+      ],
+      labels: { single: "1回", pass: "10回券", first: "初回", min: "分" },
+      note: "料金はすべて韓国ウォン(KRW)表示です。",
+      infoTitle: "店舗案内",
+      info: {
+        addressLabel: "住所",
+        address: "京畿道 城南市 盆唐区 ミグム路 215 115号",
+        addressSub: "ミグム駅1番出口から徒歩5分 · チョンソルマウル8団地 商店棟",
+        hoursLabel: "営業時間",
+        hours: "月〜土 10:00 – 22:00",
+        hoursSub: "日曜定休 · 完全予約制",
+        brandsLabel: "取扱ブランド",
+        brands: "THALAC (France) · Diego dalla Palma (Italy)"
+      },
+      footer: "Bundang Migeum, Korea · Since 2016"
+    },
+    zh: {
+      title: "LA BEAUTY STUDIO · 城南 美金",
+      intro: "位于城南市盆唐美金一带的1:1私人美容工作室。自2016年起，以THALAC（法国）与Diego dalla Palma（意大利）护理面部与身体。",
+      actions: [
+        { icon: "instagram", label: "Instagram DM 预约 (@labeauty.studio_lb)", href: LINKS.instagram, primary: true },
+        { icon: "pin", label: "Naver 地图", href: LINKS.map },
+        { icon: "pen", label: "博客指南", href: LINKS.blog }
+      ],
+      event: { eyebrow: "FIRST VISIT EVENT", title: "面部护理首次 50% OFF", note: "仅限首次到访的顾客" },
+      menuTitle: "项目与价格",
+      cats: [
+        { title: "面部护理", items: facial({
+          f: { name: "基础面部护理" }, s: { name: "特别面部护理" }, p: { name: "高端轮廓护理" }
+        }) },
+        { title: "安瓶护理", items: [
+          { name: "高端安瓶护理", en: "Premium Ampoule Care", single: 200000, pass: 1500000 }
+        ] },
+        { title: "身体护理", items: [
+          { name: "基础身体护理", en: "Basic Body Care", min: 40, single: 59000, pass: 490000 },
+          { name: "特别身体护理", en: "Special Body Care", min: 60, single: 89000, pass: 690000 }
+        ] },
+        { title: "婚礼护理", items: [
+          { name: "婚礼尊享护理", en: "Wedding Signature", min: 120, single: 300000, pass: 2500000 }
+        ] }
+      ],
+      labels: { single: "单次", pass: "10次会员卡", first: "首次", min: "分钟" },
+      note: "所有价格均以韩元（KRW）计价。",
+      infoTitle: "门店信息",
+      info: {
+        addressLabel: "地址",
+        address: "京畿道 城南市 盆唐区 美金路 215 115号",
+        addressSub: "美金站1号出口步行5分钟 · 青松村8园区商铺楼",
+        hoursLabel: "营业时间",
+        hours: "周一至周六 10:00 – 22:00",
+        hoursSub: "周日休息 · 100%预约制",
+        brandsLabel: "主要品牌",
+        brands: "THALAC (France) · Diego dalla Palma (Italy)"
+      },
+      footer: "Bundang Migeum, Korea · Since 2016"
+    }
+  };
+
+  var ICONS = {
+    calendar: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"></rect><path d="M3.5 9.5h17M8 3.5v3M16 3.5v3"></path><path d="M8 13.5h2M14 13.5h2M8 17h2M14 17h2"></path></svg>',
+    instagram: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"></circle></svg>',
+    pen: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4.2L6.2 14l9.6-9.6a1.6 1.6 0 0 1 2.3 0l1.5 1.5a1.6 1.6 0 0 1 0 2.3L10 17.8l-1.8 1.2L4 20z"></path><path d="M14.5 5.8l3.7 3.7"></path></svg>',
+    pin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6.5-6.2 6.5-11a6.5 6.5 0 1 0-13 0C5.5 14.8 12 21 12 21z"></path><circle cx="12" cy="10" r="2.4"></circle></svg>'
+  };
+
+  function esc(s) {
+    return String(s).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+
+  function won(n) {
+    return "₩" + Number(n).toLocaleString("en-US");
+  }
+
+  function itemHTML(it, t) {
+    var meta = [];
+    if (it.en && it.en !== it.name) { meta.push(esc(it.en)); }
+    if (it.min) { meta.push(it.min + t.labels.min); }
+    if (it.first) { meta.push(t.labels.first + " " + won(it.first)); }
+    var foot = "";
+    if (meta.length || it.pass) {
+      foot = '<div class="item-foot">' +
+        '<div class="item-meta">' + meta.join(" · ") + "</div>" +
+        (it.pass ? '<div class="item-pass">' + esc(t.labels.pass) + " " + won(it.pass) + "</div>" : "") +
+        "</div>";
+    }
+    return '<div class="item">' +
+      '<div class="item-head">' +
+      '<div class="item-name">' + esc(it.name) + "</div>" +
+      '<div class="item-price">' + won(it.single) + "</div>" +
+      "</div>" + foot +
+      "</div>";
+  }
+
+  function render(lang) {
+    var t = I18N[lang] || I18N.en;
+    var host = document.getElementById("content");
+    var html = "";
+
+    html += '<section class="actions">';
+    for (var i = 0; i < t.actions.length; i++) {
+      var a = t.actions[i];
+      html += '<a class="btn' + (a.primary ? " primary" : "") + '" href="' + esc(a.href) + '" target="_blank" rel="noopener noreferrer">' +
+        ICONS[a.icon] +
+        '<span class="label">' + esc(a.label) + "</span>" +
+        '<span class="arrow" aria-hidden="true">↗</span>' +
+        "</a>";
+    }
+    html += "</section>";
+
+    html += '<p class="intro">' + esc(t.intro) + "</p>";
+
+    html += '<section class="section">';
+    html += '<div class="section-head"><h2 class="section-title">' + esc(t.menuTitle) + '</h2><span class="section-rule" aria-hidden="true"></span></div>';
+    html += '<div class="event">' +
+      '<span class="eyebrow">' + esc(t.event.eyebrow) + "</span>" +
+      '<strong class="event-title">' + esc(t.event.title) + "</strong>" +
+      '<span class="event-note">' + esc(t.event.note) + "</span>" +
+      "</div>";
+    html += '<div class="menu">';
+    for (var c = 0; c < t.cats.length; c++) {
+      var cat = t.cats[c];
+      html += '<div class="cat"><h3 class="cat-title">' + esc(cat.title) + "</h3>";
+      for (var k = 0; k < cat.items.length; k++) {
+        html += itemHTML(cat.items[k], t);
+      }
+      html += "</div>";
+    }
+    html += "</div>";
+    html += '<p class="price-note">' + esc(t.note) + "</p>";
+    html += "</section>";
+
+    html += '<section class="section">';
+    html += '<div class="section-head"><h2 class="section-title">' + esc(t.infoTitle) + '</h2><span class="section-rule" aria-hidden="true"></span></div>';
+    html += '<div class="info">';
+    html += '<div class="info-row"><div class="info-label">' + esc(t.info.addressLabel) + '</div><div class="info-value">' + esc(t.info.address) +
+      '<span class="sub">' + esc(t.info.addressSub) + "</span></div></div>";
+    html += '<div class="info-row"><div class="info-label">' + esc(t.info.hoursLabel) + '</div><div class="info-value">' + esc(t.info.hours) +
+      '<span class="sub">' + esc(t.info.hoursSub) + "</span></div></div>";
+    html += '<div class="info-row"><div class="info-label">' + esc(t.info.brandsLabel) + '</div><div class="info-value brand">' + esc(t.info.brands) + "</div></div>";
+    html += "</div></section>";
+
+    host.innerHTML = html;
+    host.style.animation = "none";
+    void host.offsetWidth;
+    host.style.animation = "";
+
+    document.title = t.title;
+    document.documentElement.lang = (lang === "zh") ? "zh-Hans" : lang;
+    document.getElementById("footerNote").textContent = t.footer;
+
+    var btns = document.querySelectorAll("#langSwitch button");
+    for (var b = 0; b < btns.length; b++) {
+      btns[b].setAttribute("aria-pressed", btns[b].getAttribute("data-lang") === lang ? "true" : "false");
+    }
+  }
+
+  function detect() {
+    var param = null;
+    try {
+      var q = new URLSearchParams(window.location.search);
+      param = q.get("lang") || q.get("l");
+    } catch (e) { param = null; }
+    if (param && I18N[param]) { return { lang: param, fromUrl: true }; }
+    try {
+      var saved = window.localStorage.getItem("labeauty-lang");
+      if (saved && I18N[saved]) { return { lang: saved, fromUrl: false }; }
+    } catch (e2) { /* storage may be unavailable */ }
+    var nav = (navigator.languages && navigator.languages[0]) || navigator.language || "en";
+    var l = String(nav).toLowerCase();
+    if (l.indexOf("ko") === 0) { return { lang: "ko", fromUrl: false }; }
+    if (l.indexOf("ja") === 0) { return { lang: "ja", fromUrl: false }; }
+    if (l.indexOf("zh") === 0) { return { lang: "zh", fromUrl: false }; }
+    return { lang: "en", fromUrl: false };
+  }
+
+  function select(lang, remember) {
+    if (!I18N[lang]) { lang = "en"; }
+    if (remember !== false) {
+      try { window.localStorage.setItem("labeauty-lang", lang); } catch (e) { /* ignore */ }
+    }
+    render(lang);
+  }
+
+  document.getElementById("langSwitch").addEventListener("click", function (ev) {
+    var btn = ev.target.closest ? ev.target.closest("button[data-lang]") : null;
+    if (!btn) { return; }
+    select(btn.getAttribute("data-lang"));
+  });
+
+  var start = detect();
+  select(start.lang, !start.fromUrl);
+})();
+</script>
+</body>
+</html>
