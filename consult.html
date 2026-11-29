@@ -1,0 +1,1406 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>사전상담지 | LA BEAUTY STUDIO</title>
+<meta name="description" content="LA BEAUTY STUDIO pre-visit consultation sheet — answer in Korean, English, Japanese or Chinese and send a Korean summary to the studio.">
+<meta name="theme-color" content="#FAF7F2">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LA BEAUTY STUDIO">
+<meta property="og:title" content="Pre-Visit Consultation · LA BEAUTY STUDIO">
+<meta property="og:description" content="Answer a few questions before your visit — Korean / English / 日本語 / 中文.">
+<meta name="twitter:card" content="summary">
+<style>
+  :root{
+    --bg:#FAF7F2;
+    --ink:#2C2621;
+    --accent:#A87248;
+    --accent-deep:#8E5E3A;
+    --card:#FFFFFF;
+    --line:#E0D6CA;
+    --line-soft:#F1E9E0;
+    --muted:#7C6F63;
+    --tint:#F6EEE5;
+    --radius:2px;
+    --err:#A9492F;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Malgun Gothic",sans-serif;
+    font-size:15px;
+    line-height:1.6;
+    letter-spacing:.01em;
+    overflow-wrap:break-word;
+  }
+  .page{
+    max-width:600px;
+    margin:0 auto;
+    padding:34px 20px 40px;
+    padding-bottom:calc(44px + env(safe-area-inset-bottom));
+  }
+  .site-head{text-align:center;padding:4px 0 0}
+  .brand-rule{width:34px;height:1px;background:var(--accent);opacity:.55;margin:0 auto 20px}
+  .wordmark{
+    font-family:Georgia,"Times New Roman","Nanum Myeongjo",serif;
+    font-weight:400;
+    font-size:clamp(20px,5.6vw,26px);
+    line-height:1.25;
+    letter-spacing:.22em;
+    text-indent:.22em;
+    margin:0 0 9px;
+  }
+  .subline{
+    margin:0;
+    font-size:10px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--muted);
+  }
+  .lang-switch{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:3px;
+    margin:22px 0 0;
+    padding:4px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:999px;
+  }
+  .lang-switch button{
+    appearance:none;
+    -webkit-appearance:none;
+    border:0;
+    background:transparent;
+    color:var(--muted);
+    font:inherit;
+    font-size:12.5px;
+    letter-spacing:.02em;
+    padding:9px 2px;
+    min-height:42px;
+    border-radius:999px;
+    cursor:pointer;
+    transition:background .18s ease,color .18s ease;
+  }
+  .lang-switch button:hover{color:var(--ink)}
+  .lang-switch button[aria-pressed="true"]{
+    background:var(--accent);
+    color:#FFFFFF;
+    font-weight:600;
+  }
+  .lang-switch button:focus-visible,
+  .btn:focus-visible,
+  .submit:focus-visible,
+  .edit:focus-visible,
+  .ig-handle a:focus-visible{
+    outline:1.5px solid var(--accent-deep);
+    outline-offset:2px;
+  }
+  .lead{
+    margin:20px 6px 26px;
+    text-align:center;
+    font-size:12.5px;
+    line-height:1.8;
+    color:var(--muted);
+  }
+
+  /* ---------- form ---------- */
+  #content{animation:fade .26s ease both}
+  @keyframes fade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+
+  .block{margin:0 0 30px}
+  .block-head{display:flex;align-items:baseline;gap:9px;margin:0 0 12px;padding:0 1px}
+  .block-no{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:10.5px;
+    letter-spacing:.1em;
+    color:var(--accent);
+    padding-top:1px;
+  }
+  .block-title{
+    margin:0;
+    font-family:Georgia,"Times New Roman","Nanum Myeongjo",serif;
+    font-size:13.5px;
+    font-weight:400;
+    letter-spacing:.05em;
+    line-height:1.5;
+    color:var(--ink);
+  }
+  .hint{
+    margin-left:auto;
+    font-size:10.5px;
+    letter-spacing:.02em;
+    color:var(--muted);
+    white-space:nowrap;
+    padding-top:2px;
+  }
+
+  .field{display:block;margin:0 0 11px}
+  .field:last-child{margin-bottom:0}
+  .field-label{
+    display:block;
+    margin:0 0 7px;
+    padding:0 1px;
+    font-size:11.5px;
+    font-weight:600;
+    letter-spacing:.05em;
+    color:#4A4038;
+  }
+  .req{color:var(--accent);font-style:normal;margin-left:3px;font-size:12px}
+  input[type="text"],
+  textarea{
+    display:block;
+    width:100%;
+    appearance:none;
+    -webkit-appearance:none;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    color:var(--ink);
+    font:inherit;
+    font-size:16px;
+    line-height:1.5;
+    padding:12px 14px;
+    min-height:50px;
+    transition:border-color .16s ease,box-shadow .16s ease;
+  }
+  textarea{min-height:100px;resize:vertical;padding-top:12px}
+  input[type="text"]::placeholder,
+  textarea::placeholder{color:#B4A89B;font-size:14px;letter-spacing:0}
+  input[type="text"]:focus,
+  textarea:focus{
+    outline:none;
+    border-color:var(--accent);
+    box-shadow:0 0 0 3px rgba(168,114,72,.10);
+  }
+  .field.has-error input[type="text"]{border-color:var(--err)}
+  .field-err{
+    display:none;
+    margin:6px 1px 0;
+    font-size:11.5px;
+    color:var(--err);
+  }
+  .field.has-error .field-err{display:block}
+
+  .check-list{display:flex;flex-direction:column;gap:8px}
+  .check{
+    position:relative;
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    min-height:52px;
+    padding:15px 15px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    cursor:pointer;
+    transition:border-color .16s ease,background .16s ease;
+  }
+  .check:hover{border-color:#CDBEAE}
+  .check input{
+    position:absolute;
+    opacity:0;
+    width:0;height:0;
+    margin:0;
+  }
+  .box{
+    flex:none;
+    width:19px;height:19px;
+    margin-top:2px;
+    border:1px solid #C9BCAC;
+    border-radius:1px;
+    background:#FFFFFF;
+    position:relative;
+    transition:background .16s ease,border-color .16s ease;
+  }
+  .box::after{
+    content:"";
+    position:absolute;
+    left:5.5px;top:1.5px;
+    width:4.5px;height:9.5px;
+    border:solid #FFFFFF;
+    border-width:0 1.6px 1.6px 0;
+    transform:rotate(45deg) scale(.5);
+    opacity:0;
+    transition:opacity .14s ease,transform .14s ease;
+  }
+  .check-text{
+    font-size:14.5px;
+    line-height:1.55;
+    min-width:0;
+    padding-top:1px;
+  }
+  .check.is-on{border-color:var(--accent);background:#FFFCF8}
+  .check.is-on .box{background:var(--accent);border-color:var(--accent)}
+  .check.is-on .box::after{opacity:1;transform:rotate(45deg) scale(1)}
+  .check.is-on .check-text{font-weight:600}
+  .check input:focus-visible + .box{outline:1.5px solid var(--accent-deep);outline-offset:2px}
+
+  .seg-group{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .seg{
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    min-height:56px;
+    padding:12px 6px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    font-size:13px;
+    line-height:1.4;
+    color:var(--ink);
+    cursor:pointer;
+    transition:background .16s ease,border-color .16s ease,color .16s ease;
+  }
+  .seg input{
+    position:absolute;
+    opacity:0;
+    width:0;height:0;
+    margin:0;
+  }
+  .seg:hover{border-color:#CDBEAE}
+  .seg.is-on{
+    background:var(--accent);
+    border-color:var(--accent);
+    color:#FFFFFF;
+    font-weight:600;
+    box-shadow:0 6px 16px -12px rgba(168,114,72,.9);
+  }
+  .seg input:focus-visible ~ span{outline:1.5px solid var(--accent-deep);outline-offset:4px}
+
+  .required-note{
+    margin:26px 2px 0;
+    font-size:11px;
+    color:var(--muted);
+    letter-spacing:.02em;
+  }
+  .submit{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:9px;
+    width:100%;
+    margin-top:12px;
+    padding:17px 18px;
+    min-height:56px;
+    background:var(--accent);
+    border:1px solid var(--accent);
+    border-radius:var(--radius);
+    color:#FFFFFF;
+    font:inherit;
+    font-size:15px;
+    font-weight:600;
+    letter-spacing:.02em;
+    cursor:pointer;
+    box-shadow:0 10px 22px -16px rgba(168,114,72,1);
+    transition:background .16s ease,transform .12s ease;
+  }
+  .submit:hover{background:var(--accent-deep);border-color:var(--accent-deep)}
+  .submit:active{transform:translateY(1px)}
+  .submit .arrow{font-size:12px;opacity:.8;line-height:1}
+
+  /* ---------- result ---------- */
+  .result{display:none}
+  body.done .form-wrap{display:none}
+  body.done .result{display:block;animation:fade .3s ease both}
+  .result-head{text-align:center;padding:6px 0 0}
+  .result-check{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:46px;height:46px;
+    margin-bottom:14px;
+    border:1px solid var(--accent);
+    border-radius:50%;
+    color:var(--accent);
+  }
+  .result-check svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .result-title{
+    margin:0 0 9px;
+    font-family:Georgia,"Times New Roman","Nanum Myeongjo",serif;
+    font-size:19px;
+    font-weight:400;
+    letter-spacing:.04em;
+  }
+  .result-lead{
+    max-width:390px;
+    margin:0 auto;
+    font-size:12.5px;
+    line-height:1.75;
+    color:var(--muted);
+  }
+  .summary{
+    position:relative;
+    margin:22px 0 0;
+    padding:24px 17px 18px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+  }
+  .summary::before{
+    content:"";
+    position:absolute;
+    inset:7px;
+    border:1px solid rgba(168,114,72,.18);
+    pointer-events:none;
+  }
+  .summary-head{position:relative;text-align:center;margin:0 0 14px}
+  .summary-brand{
+    display:block;
+    margin-bottom:5px;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:9px;
+    letter-spacing:.26em;
+    color:var(--accent);
+  }
+  .summary-title{
+    margin:0;
+    font-family:Georgia,"Times New Roman","Nanum Myeongjo",serif;
+    font-size:15.5px;
+    font-weight:400;
+    letter-spacing:.08em;
+  }
+  .summary-rule{width:26px;height:1px;background:var(--accent);opacity:.45;margin:10px auto 0}
+  .sum-row{
+    position:relative;
+    display:grid;
+    grid-template-columns:86px 1fr;
+    gap:10px;
+    padding:10px 0;
+    border-top:1px solid var(--line-soft);
+  }
+  .sum-none{border-top:1px solid var(--line-soft);height:0;padding:0}
+  .sum-label{
+    padding-top:2px;
+    font-size:10.5px;
+    font-weight:600;
+    letter-spacing:.07em;
+    line-height:1.5;
+    color:var(--accent);
+  }
+  .sum-label-alt{
+    display:block;
+    margin-top:2px;
+    font-size:9px;
+    font-weight:400;
+    letter-spacing:.03em;
+    color:var(--muted);
+    line-height:1.4;
+  }
+  .sum-value{
+    font-size:14px;
+    line-height:1.65;
+    white-space:pre-wrap;
+    word-break:break-word;
+  }
+  .sum-alt{
+    display:block;
+    margin-top:2px;
+    font-size:11.5px;
+    line-height:1.55;
+    color:var(--muted);
+  }
+  .sum-foot{
+    position:relative;
+    margin:14px 0 0;
+    padding-top:11px;
+    border-top:1px solid var(--line-soft);
+    font-size:10.5px;
+    line-height:1.7;
+    color:var(--muted);
+    text-align:center;
+  }
+  .result-actions{display:flex;flex-direction:column;gap:9px;margin-top:16px}
+  .btn{
+    display:flex;
+    align-items:center;
+    gap:11px;
+    padding:15px 17px;
+    min-height:52px;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    color:var(--ink);
+    font:inherit;
+    font-size:14.5px;
+    font-weight:500;
+    line-height:1.4;
+    text-align:left;
+    text-decoration:none;
+    cursor:pointer;
+    transition:border-color .18s ease,background .18s ease,transform .12s ease;
+  }
+  .btn svg{width:19px;height:19px;flex:none;stroke:currentColor;fill:none;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
+  .btn .label{flex:1;min-width:0}
+  .btn .arrow{font-size:12px;opacity:.4;line-height:1}
+  .btn:hover{border-color:var(--accent)}
+  .btn:active{transform:translateY(1px)}
+  .btn.primary{
+    background:var(--accent);
+    border-color:var(--accent);
+    color:#FFFFFF;
+    font-weight:600;
+    box-shadow:0 8px 18px -14px rgba(168,114,72,.9);
+  }
+  .btn.primary:hover{background:var(--accent-deep);border-color:var(--accent-deep)}
+  .btn.primary .arrow{opacity:.75}
+  .paste-hint{
+    margin:11px 4px 0;
+    text-align:center;
+    font-size:11px;
+    line-height:1.75;
+    color:var(--muted);
+  }
+  .ig-handle{
+    margin:14px 0 0;
+    text-align:center;
+    font-size:11.5px;
+    color:var(--muted);
+    letter-spacing:.02em;
+  }
+  .ig-handle a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(168,114,72,.35);padding-bottom:1px}
+  .edit{
+    display:block;
+    width:100%;
+    margin:14px 0 0;
+    padding:10px;
+    background:transparent;
+    border:0;
+    color:var(--muted);
+    font:inherit;
+    font-size:12.5px;
+    text-decoration:underline;
+    text-underline-offset:3px;
+    cursor:pointer;
+  }
+  .edit:hover{color:var(--ink)}
+
+  /* ---------- toast ---------- */
+  .toast{
+    position:fixed;
+    left:50%;
+    bottom:calc(26px + env(safe-area-inset-bottom));
+    z-index:30;
+    max-width:calc(100% - 40px);
+    padding:11px 18px;
+    background:#2C2621;
+    color:#FFF9F3;
+    font-size:12.5px;
+    line-height:1.55;
+    text-align:center;
+    border-radius:999px;
+    box-shadow:0 10px 26px -14px rgba(44,38,33,.8);
+    opacity:0;
+    transform:translate(-50%,10px);
+    pointer-events:none;
+    transition:opacity .22s ease,transform .22s ease;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  .site-foot{
+    margin-top:38px;
+    text-align:center;
+    font-size:10.5px;
+    line-height:1.9;
+    letter-spacing:.1em;
+    color:var(--muted);
+  }
+  .site-foot .mark{
+    display:block;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:10.5px;
+    letter-spacing:.2em;
+    color:var(--ink);
+    margin-bottom:4px;
+  }
+  .noscript{
+    max-width:600px;
+    margin:0 auto;
+    padding:0 20px 40px;
+    font-size:13px;
+    color:var(--muted);
+  }
+  @media (max-width:380px){
+    .page{padding-left:16px;padding-right:16px}
+    .subline{font-size:9px;letter-spacing:.09em}
+    .wordmark{letter-spacing:.16em;text-indent:.16em}
+    .seg{font-size:12px;padding:12px 4px}
+    .check-text{font-size:14px}
+    .sum-row{grid-template-columns:74px 1fr;gap:8px}
+  }
+  @media (min-width:640px){
+    .page{max-width:620px;padding:52px 28px 60px;padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+    .wordmark{font-size:27px}
+    .lead{font-size:13px}
+    .check{padding:16px 17px}
+    .summary{padding:28px 24px 20px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    #content,.result{animation:none}
+    .btn,.submit,.lang-switch button,.toast{transition:none}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="site-head">
+    <div class="brand-rule" aria-hidden="true"></div>
+    <h1 class="wordmark">LA BEAUTY STUDIO</h1>
+    <p class="subline" data-i18n="subline">Pre-Visit Consultation</p>
+  </header>
+
+  <div class="lang-switch" id="langSwitch" role="group" aria-label="Language">
+    <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
+    <button type="button" data-lang="en" aria-pressed="false">English</button>
+    <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+    <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+  </div>
+
+  <main id="content">
+    <p class="lead" data-i18n="lead">방문 전에 미리 알려주시면, 맞춤으로 준비해 두겠습니다. 1분이면 충분해요.</p>
+
+    <div class="form-wrap" id="formWrap">
+      <form id="consultForm" novalidate>
+
+        <section class="block">
+          <div class="block-head">
+            <span class="block-no" aria-hidden="true">01</span>
+            <h2 class="block-title" data-i18n="s1">기본 정보</h2>
+          </div>
+          <label class="field" id="nameField">
+            <span class="field-label"><span data-i18n="fName">성함 / 닉네임</span><em class="req" aria-hidden="true">*</em></span>
+            <input type="text" id="name" name="name" autocomplete="name" data-i18n-ph="phName" placeholder="예: 김민선">
+            <span class="field-err" id="nameErr" data-i18n="errName">성함을 입력해 주세요.</span>
+          </label>
+          <label class="field">
+            <span class="field-label" data-i18n="fContact">인스타 ID 또는 연락처</span>
+            <input type="text" id="contact" name="contact" autocomplete="off" spellcheck="false" data-i18n-ph="phContact" placeholder="예: @your_id / 010-0000-0000">
+          </label>
+          <label class="field">
+            <span class="field-label" data-i18n="fVisit">방문 예정일 · 시간</span>
+            <input type="text" id="visit" name="visit" autocomplete="off" data-i18n-ph="phVisit" placeholder="예: 12월 5일 (금) 오후 3시">
+          </label>
+        </section>
+
+        <section class="block">
+          <div class="block-head">
+            <span class="block-no" aria-hidden="true">02</span>
+            <h2 class="block-title" data-i18n="s2">국적 · 선호 언어</h2>
+          </div>
+          <label class="field">
+            <span class="field-label" data-i18n="fOrigin">국적 / 선호 언어</span>
+            <input type="text" id="origin" name="origin" autocomplete="country-name" data-i18n-ph="phOrigin" placeholder="예: 중국 / 중국어 (English 가능)">
+          </label>
+        </section>
+
+        <section class="block">
+          <div class="block-head">
+            <span class="block-no" aria-hidden="true">03</span>
+            <h2 class="block-title" data-i18n="s3">오늘 가장 신경 쓰이는 고민</h2>
+            <span class="hint" data-i18n="hintMulti">복수 선택 가능</span>
+          </div>
+          <div class="check-list" id="concernList">
+            <label class="check"><input type="checkbox" name="concern" value="dry"><span class="box" aria-hidden="true"></span><span class="check-text" data-i18n="c1">건조·속당김</span></label>
+            <label class="check"><input type="checkbox" name="concern" value="red"><span class="box" aria-hidden="true"></span><span class="check-text" data-i18n="c2">붉은기·예민함</span></label>
+            <label class="check"><input type="checkbox" name="concern" value="jaw"><span class="box" aria-hidden="true"></span><span class="check-text" data-i18n="c3">턱선 탄력·부기</span></label>
+            <label class="check"><input type="checkbox" name="concern" value="pore"><span class="box" aria-hidden="true"></span><span class="check-text" data-i18n="c4">트러블·모공</span></label>
+            <label class="check"><input type="checkbox" name="concern" value="stiff"><span class="box" aria-hidden="true"></span><span class="check-text" data-i18n="c5">어깨·목·등 뭉침</span></label>
+          </div>
+        </section>
+
+        <section class="block">
+          <div class="block-head">
+            <span class="block-no" aria-hidden="true">04</span>
+            <h2 class="block-title" id="intensityTitle" data-i18n="s4">희망하는 관리 강도</h2>
+            <span class="hint" data-i18n="hintOne">한 가지만 선택</span>
+          </div>
+          <div class="seg-group" id="intensityGroup" role="radiogroup" aria-labelledby="intensityLabel">
+            <label class="seg"><input type="radio" name="intensity" value="gentle"><span data-i18n="i1">부드럽게</span></label>
+            <label class="seg"><input type="radio" name="intensity" value="medium"><span data-i18n="i2">적당히</span></label>
+            <label class="seg"><input type="radio" name="intensity" value="firm"><span data-i18n="i3">시원하게 강하게</span></label>
+          </div>
+        </section>
+
+        <section class="block">
+          <div class="block-head">
+            <span class="block-no" aria-hidden="true">05</span>
+            <h2 class="block-title" data-i18n="s5">확인해야 할 건강·피부 상태</h2>
+            <span class="hint" data-i18n="hintAll">해당 항목 모두</span>
+          </div>
+          <div class="check-list" id="healthList">
+            <label class="check"><input type="checkbox" name="health" value="allergy"><span class="box" aria-hidden="true"></span><span class="check-text" data-i18n="h1">특정 성분 알레르기 있음</span></label>
+            <label class="check"><input type="checkbox" name="health" value="pregnant"><span class="box" aria-hidden="true"></span><span class="check-text" data-i18n="h2">임신 중 또는 가능성 있음</span></label>
+            <label class="check"><input type="checkbox" name="health" value="treatment"><span class="box" aria-hidden="true"></span><span class="check-text" data-i18n="h3">최근 2주 내 피부과 시술(필링·레이저 등)</span></label>
+            <label class="check"><input type="checkbox" name="health" value="avoid"><span class="box" aria-hidden="true"></span><span class="check-text" data-i18n="h4">피해야 할 부위 있음</span></label>
+            <label class="check"><input type="checkbox" name="health" value="none"><span class="box" aria-hidden="true"></span><span class="check-text" data-i18n="h5">해당 없음</span></label>
+          </div>
+        </section>
+
+        <section class="block">
+          <div class="block-head">
+            <span class="block-no" aria-hidden="true">06</span>
+            <h2 class="block-title" data-i18n="s6">원장님께 남길 메모</h2>
+            <span class="hint" data-i18n="optMemo">선택사항</span>
+          </div>
+          <label class="field">
+            <span class="field-label" data-i18n="fMemo">자유롭게 적어 주세요</span>
+            <textarea id="memo" name="memo" rows="3" data-i18n-ph="phMemo" placeholder="예: 왼쪽 볼이 자주 붉어져요. 향이 강한 제품은 피하고 싶어요."></textarea>
+          </label>
+        </section>
+
+        <p class="required-note" data-i18n="requiredNote">* 표시는 필수 항목입니다.</p>
+        <button type="submit" class="submit">
+          <span data-i18n="submit">상담지 완성하기</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+      </form>
+    </div>
+
+    <section class="result" id="result" aria-live="polite">
+      <div class="result-head">
+        <span class="result-check" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>
+        </span>
+        <h2 class="result-title" data-i18n="resultTitle">접수 완료</h2>
+        <p class="result-lead" data-i18n="resultLead">아래 요약을 복사해서 인스타그램 DM으로 보내주세요. 원장님이 바로 확인합니다.</p>
+      </div>
+
+      <div class="summary" id="summary"></div>
+
+      <div class="result-actions">
+        <button type="button" class="btn" id="copyBtn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="12" height="12" rx="1.5"></rect><path d="M15.5 8.5v-3a1.5 1.5 0 0 0-1.5-1.5H5a1.5 1.5 0 0 0-1.5 1.5v9A1.5 1.5 0 0 0 5 16h3"></path></svg>
+          <span class="label" data-i18n="copyBtn">한국어 요약 복사하기</span>
+        </button>
+        <button type="button" class="btn primary" id="igBtn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"></circle></svg>
+          <span class="label" data-i18n="igBtn">인스타 DM으로 보내기</span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </button>
+      </div>
+
+      <p class="paste-hint" data-i18n="pasteHint">복사한 요약은 인스타그램 DM · 카카오톡 · 문자 어디든 붙여넣어 보내실 수 있어요.</p>
+      <p class="ig-handle" data-i18n-html="igHandle"><a href="https://www.instagram.com/labeauty.studio_lb/" target="_blank" rel="noopener noreferrer">@labeauty.studio_lb</a></p>
+      <button type="button" class="edit" id="editBtn" data-i18n="editBtn">다시 수정하기</button>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <span class="mark">LA BEAUTY STUDIO</span>
+    <span data-i18n="footer">분당 미금 · 2016년부터</span>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <div class="noscript">
+    <p><strong>LA BEAUTY STUDIO</strong> — Pre-Visit Consultation</p>
+    <p>This form needs JavaScript. Please send your questions by Instagram DM <a href="https://www.instagram.com/labeauty.studio_lb/">@labeauty.studio_lb</a>.</p>
+  </div>
+</noscript>
+
+<script>
+(function () {
+  "use strict";
+
+  var IG_URL = "https://ig.me/m/labeauty.studio_lb";
+  var IG_PROFILE = "https://www.instagram.com/labeauty.studio_lb/";
+  var STORE_KEY = "labeauty-lang";
+
+  /* Korean terms — the summary the director reads. */
+  var KO = {
+    concerns: {
+      dry: "건조·속당김",
+      red: "붉은기·예민함",
+      jaw: "턱선 탄력·부기",
+      pore: "트러블·모공",
+      stiff: "어깨·목·등 뭉침"
+    },
+    intensity: {
+      gentle: "부드럽게",
+      medium: "적당히",
+      firm: "시원하게 강하게"
+    },
+    health: {
+      allergy: "특정 성분 알레르기 있음",
+      pregnant: "임신 중 또는 가능성 있음",
+      treatment: "최근 2주 내 피부과 시술(필링·레이저 등)",
+      avoid: "피해야 할 부위 있음",
+      none: "해당 없음"
+    },
+    rows: {
+      name: "성함",
+      contact: "인스타 / 연락처",
+      visit: "방문 예정",
+      origin: "국적 / 언어",
+      concern: "고민",
+      intensity: "관리 강도",
+      health: "건강·피부",
+      memo: "메모",
+      lang: "작성 언어"
+    }
+  };
+
+  var I18N = {
+    ko: {
+      docTitle: "사전상담지 | LA BEAUTY STUDIO",
+      subline: "Pre-Visit Consultation",
+      lead: "방문 전에 미리 알려주시면, 맞춤으로 준비해 두겠습니다. 1분이면 충분해요.",
+      s1: "기본 정보",
+      s2: "국적 · 선호 언어",
+      s3: "오늘 가장 신경 쓰이는 고민",
+      s4: "희망하는 관리 강도",
+      s5: "확인해야 할 건강·피부 상태",
+      s6: "원장님께 남길 메모",
+      hintMulti: "복수 선택 가능",
+      hintOne: "한 가지만 선택",
+      hintAll: "해당 항목 모두",
+      optMemo: "선택사항",
+      fName: "성함 / 닉네임",
+      phName: "예: 김민선",
+      fContact: "인스타 ID 또는 연락처",
+      phContact: "예: @your_id / 010-0000-0000",
+      fVisit: "방문 예정일 · 시간",
+      phVisit: "예: 12월 5일 (금) 오후 3시",
+      fOrigin: "국적 / 선호 언어",
+      phOrigin: "예: 중국 / 중국어 (English 가능)",
+      fMemo: "자유롭게 적어 주세요",
+      phMemo: "예: 왼쪽 볼이 자주 붉어져요. 향이 강한 제품은 피하고 싶어요.",
+      c1: KO.concerns.dry,
+      c2: KO.concerns.red,
+      c3: KO.concerns.jaw,
+      c4: KO.concerns.pore,
+      c5: KO.concerns.stiff,
+      i1: KO.intensity.gentle,
+      i2: KO.intensity.medium,
+      i3: KO.intensity.firm,
+      h1: KO.health.allergy,
+      h2: KO.health.pregnant,
+      h3: KO.health.treatment,
+      h4: KO.health.avoid,
+      h5: KO.health.none,
+      requiredNote: "* 표시는 필수 항목입니다.",
+      submit: "상담지 완성하기",
+      errName: "성함을 입력해 주세요.",
+      resultTitle: "접수 완료",
+      resultLead: "아래 요약을 복사해서 인스타그램 DM으로 보내주세요. 원장님이 바로 확인합니다.",
+      copyBtn: "한국어 요약 복사하기",
+      igBtn: "인스타 DM으로 보내기",
+      editBtn: "다시 수정하기",
+      pasteHint: "복사한 요약은 인스타그램 DM · 카카오톡 · 문자 어디든 붙여넣어 보내실 수 있어요.",
+      igHandle: '<a href="https://www.instagram.com/labeauty.studio_lb/" target="_blank" rel="noopener noreferrer">@labeauty.studio_lb</a>',
+      toastCopied: "요약을 복사했어요",
+      toastCopiedDM: "요약을 복사했어요. 인스타그램에 붙여넣어 보내주세요.",
+      toastFail: "복사가 안 되면 요약을 길게 눌러 직접 복사해 주세요.",
+      sumBrand: "LA BEAUTY STUDIO",
+      sumTitle: "사전상담지",
+      sumFoot: "라뷰티스튜디오 · 분당 미금 · 100% 예약제",
+      memoNote: "이름·메모는 작성하신 그대로 표시됩니다.",
+      langName: "한국어",
+      rows: KO.rows,
+      concerns: KO.concerns,
+      intensity: KO.intensity,
+      health: KO.health
+    },
+    en: {
+      docTitle: "Pre-Visit Consultation | LA BEAUTY STUDIO",
+      subline: "Pre-Visit Consultation",
+      lead: "Tell us a little before you come and we will prepare your treatment in advance. It takes about a minute.",
+      s1: "Your details",
+      s2: "Nationality · Language",
+      s3: "What concerns you most today",
+      s4: "Preferred treatment intensity",
+      s5: "Health & skin conditions to note",
+      s6: "Note for the director",
+      hintMulti: "Select all that apply",
+      hintOne: "Choose one",
+      hintAll: "Select all that apply",
+      optMemo: "Optional",
+      fName: "Name / Nickname",
+      phName: "e.g. Minseon Kim",
+      fContact: "Instagram ID or contact",
+      phContact: "e.g. @your_id / +82 10-0000-0000",
+      fVisit: "Planned visit date & time",
+      phVisit: "e.g. Dec 5 (Fri), 3:00 PM",
+      fOrigin: "Nationality / preferred language",
+      phOrigin: "e.g. China / Chinese (English OK)",
+      fMemo: "Anything you would like us to know",
+      phMemo: "e.g. My left cheek flushes easily. I would like to avoid strongly fragranced products.",
+      c1: "Dryness & tightness",
+      c2: "Redness & sensitivity",
+      c3: "Jawline firmness & puffiness",
+      c4: "Breakouts & pores",
+      c5: "Stiff shoulders, neck & back",
+      i1: "Gentle",
+      i2: "Medium",
+      i3: "Firm",
+      h1: "Allergy to certain ingredients",
+      h2: "Pregnant or possibly pregnant",
+      h3: "Dermatology treatment in the past 2 weeks (peeling, laser, etc.)",
+      h4: "An area to avoid",
+      h5: "None of these",
+      requiredNote: "Items marked * are required.",
+      submit: "Complete consultation",
+      errName: "Please enter your name.",
+      resultTitle: "All set",
+      resultLead: "Copy the summary below and send it to us on Instagram DM. The director will read it right away.",
+      copyBtn: "Copy Korean summary",
+      igBtn: "Send via Instagram DM",
+      editBtn: "Edit my answers",
+      pasteHint: "You can paste the summary into Instagram DM, KakaoTalk or any text message.",
+      igHandle: '<a href="https://www.instagram.com/labeauty.studio_lb/" target="_blank" rel="noopener noreferrer">@labeauty.studio_lb</a>',
+      toastCopied: "Summary copied",
+      toastCopiedDM: "Summary copied. Paste it into Instagram.",
+      toastFail: "If copying does not work, press and hold the summary to copy it.",
+      sumBrand: "LA BEAUTY STUDIO",
+      sumTitle: "Pre-Visit Consultation",
+      sumFoot: "LA BEAUTY STUDIO · Bundang Migeum · By appointment only",
+      memoNote: "Your name and note appear exactly as you wrote them.",
+      langName: "English",
+      rows: {
+        name: "Name",
+        contact: "Instagram / Contact",
+        visit: "Visit",
+        origin: "Nationality / Language",
+        concern: "Concerns",
+        intensity: "Intensity",
+        health: "Health & skin",
+        memo: "Note",
+        lang: "Language"
+      },
+      concerns: {
+        dry: "Dryness & tightness",
+        red: "Redness & sensitivity",
+        jaw: "Jawline firmness & puffiness",
+        pore: "Breakouts & pores",
+        stiff: "Stiff shoulders, neck & back"
+      },
+      intensity: { gentle: "Gentle", medium: "Medium", firm: "Firm" },
+      health: {
+        allergy: "Allergy to certain ingredients",
+        pregnant: "Pregnant or possibly pregnant",
+        treatment: "Dermatology treatment in the past 2 weeks",
+        avoid: "An area to avoid",
+        none: "None of these"
+      }
+    },
+    ja: {
+      docTitle: "事前カウンセリングシート | LA BEAUTY STUDIO",
+      subline: "Pre-Visit Consultation",
+      lead: "ご来店前に少しだけ教えてください。お一人おひとりに合わせて準備いたします。1分ほどで完了します。",
+      s1: "基本情報",
+      s2: "国籍・ご希望の言語",
+      s3: "今日いちばん気になるお悩み",
+      s4: "ご希望の施術の強さ",
+      s5: "確認しておきたい健康・肌の状態",
+      s6: "院長へのメモ",
+      hintMulti: "複数選択可",
+      hintOne: "1つお選びください",
+      hintAll: "該当するものをすべて",
+      optMemo: "任意",
+      fName: "お名前 / ニックネーム",
+      phName: "例：キム・ミンソン",
+      fContact: "Instagram ID またはご連絡先",
+      phContact: "例：@your_id / +82 10-0000-0000",
+      fVisit: "ご来店予定の日時",
+      phVisit: "例：12月5日（金）15:00",
+      fOrigin: "国籍 / ご希望の言語",
+      phOrigin: "例：日本 / 日本語",
+      fMemo: "自由にお書きください",
+      phMemo: "例：左の頬が赤くなりやすいです。香りの強い製品は避けたいです。",
+      c1: "乾燥・つっぱり",
+      c2: "赤み・敏感",
+      c3: "フェイスラインのたるみ・むくみ",
+      c4: "ニキビ・毛穴",
+      c5: "肩・首・背中のこり",
+      i1: "やさしく",
+      i2: "ほどよく",
+      i3: "しっかり強め",
+      h1: "特定成分のアレルギーあり",
+      h2: "妊娠中・妊娠の可能性あり",
+      h3: "過去2週間以内に皮膚科施術（ピーリング・レーザーなど）",
+      h4: "避けたい部位がある",
+      h5: "該当なし",
+      requiredNote: "* は必須項目です。",
+      submit: "カウンセリングシートを完成する",
+      errName: "お名前を入力してください。",
+      resultTitle: "受け付けました",
+      resultLead: "下のサマリーをコピーして、InstagramのDMでお送りください。院長がすぐに確認いたします。",
+      copyBtn: "韓国語サマリーをコピー",
+      igBtn: "Instagram DMで送る",
+      editBtn: "修正する",
+      pasteHint: "コピーしたサマリーは、Instagram DM・KakaoTalk・SMSのどこにでも貼り付けて送れます。",
+      igHandle: '<a href="https://www.instagram.com/labeauty.studio_lb/" target="_blank" rel="noopener noreferrer">@labeauty.studio_lb</a>',
+      toastCopied: "サマリーをコピーしました",
+      toastCopiedDM: "サマリーをコピーしました。Instagramに貼り付けてください。",
+      toastFail: "コピーできない場合は、サマリーを長押ししてコピーしてください。",
+      sumBrand: "LA BEAUTY STUDIO",
+      sumTitle: "事前カウンセリングシート",
+      sumFoot: "LA BEAUTY STUDIO · 盆唐ミグム · 完全予約制",
+      memoNote: "お名前とメモはご記入のまま表示されます。",
+      langName: "日本語",
+      rows: {
+        name: "お名前",
+        contact: "Instagram / ご連絡先",
+        visit: "ご来店予定",
+        origin: "国籍 / 言語",
+        concern: "お悩み",
+        intensity: "施術の強さ",
+        health: "健康・肌の状態",
+        memo: "メモ",
+        lang: "記入言語"
+      },
+      concerns: {
+        dry: "乾燥・つっぱり",
+        red: "赤み・敏感",
+        jaw: "フェイスラインのたるみ・むくみ",
+        pore: "ニキビ・毛穴",
+        stiff: "肩・首・背中のこり"
+      },
+      intensity: { gentle: "やさしく", medium: "ほどよく", firm: "しっかり強め" },
+      health: {
+        allergy: "特定成分のアレルギーあり",
+        pregnant: "妊娠中・妊娠の可能性あり",
+        treatment: "過去2週間以内に皮膚科施術",
+        avoid: "避けたい部位がある",
+        none: "該当なし"
+      }
+    },
+    zh: {
+      docTitle: "到店前咨询表 | LA BEAUTY STUDIO",
+      subline: "Pre-Visit Consultation",
+      lead: "到店前告诉我们一些情况，我们会提前为您做好准备。大约需要1分钟。",
+      s1: "基本信息",
+      s2: "国籍 · 语言",
+      s3: "今天最在意的困扰",
+      s4: "希望的管理力度",
+      s5: "需要了解的健康·皮肤状况",
+      s6: "给院长的留言",
+      hintMulti: "可多选",
+      hintOne: "请选择一项",
+      hintAll: "请选择所有适用项",
+      optMemo: "选填",
+      fName: "姓名 / 昵称",
+      phName: "例：金敏善",
+      fContact: "Instagram ID 或联系方式",
+      phContact: "例：@your_id / +82 10-0000-0000",
+      fVisit: "预计到店日期 · 时间",
+      phVisit: "例：12月5日（周五）下午3点",
+      fOrigin: "国籍 / 希望使用的语言",
+      phOrigin: "例：中国 / 中文（可用英文）",
+      fMemo: "请自由填写",
+      phMemo: "例：左脸颊容易泛红，希望避开香味浓的产品。",
+      c1: "干燥·紧绷",
+      c2: "泛红·敏感",
+      c3: "下颌线松弛·浮肿",
+      c4: "痘痘·毛孔",
+      c5: "肩颈背部僵硬",
+      i1: "轻柔",
+      i2: "适中",
+      i3: "力度偏强",
+      h1: "对特定成分过敏",
+      h2: "怀孕中或可能怀孕",
+      h3: "近两周内做过皮肤科项目（焕肤、激光等）",
+      h4: "有需避开的部位",
+      h5: "无",
+      requiredNote: "标有 * 的为必填项。",
+      submit: "提交咨询表",
+      errName: "请输入姓名。",
+      resultTitle: "已提交",
+      resultLead: "请复制下面的摘要，通过 Instagram DM 发送给我们。院长会立即确认。",
+      copyBtn: "复制韩语摘要",
+      igBtn: "通过 Instagram DM 发送",
+      editBtn: "返回修改",
+      pasteHint: "复制好的摘要可以粘贴到 Instagram DM、KakaoTalk 或短信中发送。",
+      igHandle: '<a href="https://www.instagram.com/labeauty.studio_lb/" target="_blank" rel="noopener noreferrer">@labeauty.studio_lb</a>',
+      toastCopied: "已复制摘要",
+      toastCopiedDM: "已复制摘要，请粘贴到 Instagram。",
+      toastFail: "如果无法复制，请长按摘要手动复制。",
+      sumBrand: "LA BEAUTY STUDIO",
+      sumTitle: "到店前咨询表",
+      sumFoot: "LA BEAUTY STUDIO · 盆唐美金 · 100%预约制",
+      memoNote: "姓名与留言按您填写的内容原样显示。",
+      langName: "中文",
+      rows: {
+        name: "姓名",
+        contact: "Instagram / 联系方式",
+        visit: "预计到店",
+        origin: "国籍 / 语言",
+        concern: "困扰",
+        intensity: "管理力度",
+        health: "健康·皮肤",
+        memo: "留言",
+        lang: "填写语言"
+      },
+      concerns: {
+        dry: "干燥·紧绷",
+        red: "泛红·敏感",
+        jaw: "下颌线松弛·浮肿",
+        pore: "痘痘·毛孔",
+        stiff: "肩颈背部僵硬"
+      },
+      intensity: { gentle: "轻柔", medium: "适中", firm: "力度偏强" },
+      health: {
+        allergy: "对特定成分过敏",
+        pregnant: "怀孕中或可能怀孕",
+        treatment: "近两周内做过皮肤科项目",
+        avoid: "有需避开的部位",
+        none: "无"
+      }
+    }
+  };
+
+  var lang = "ko";
+  var lastData = null;
+  var toastTimer = null;
+
+  function $(id) { return document.getElementById(id); }
+
+  function esc(s) {
+    return String(s).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+
+  function t() { return I18N[lang] || I18N.en; }
+
+  /* ---------- language ---------- */
+
+  function applyLang(next) {
+    if (!I18N[next]) { next = "en"; }
+    lang = next;
+    var dict = I18N[lang];
+
+    document.documentElement.lang = (lang === "zh") ? "zh-Hans" : lang;
+    document.title = dict.docTitle;
+
+    var nodes = document.querySelectorAll("[data-i18n]");
+    for (var i = 0; i < nodes.length; i++) {
+      var key = nodes[i].getAttribute("data-i18n");
+      if (dict[key] != null) { nodes[i].textContent = dict[key]; }
+    }
+    var phs = document.querySelectorAll("[data-i18n-ph]");
+    for (var j = 0; j < phs.length; j++) {
+      var pk = phs[j].getAttribute("data-i18n-ph");
+      if (dict[pk] != null) { phs[j].setAttribute("placeholder", dict[pk]); }
+    }
+    var htmls = document.querySelectorAll("[data-i18n-html]");
+    for (var h = 0; h < htmls.length; h++) {
+      var hk = htmls[h].getAttribute("data-i18n-html");
+      if (dict[hk] != null) { htmls[h].innerHTML = dict[hk]; }
+    }
+
+    var btns = document.querySelectorAll("#langSwitch button");
+    for (var b = 0; b < btns.length; b++) {
+      btns[b].setAttribute("aria-pressed", btns[b].getAttribute("data-lang") === lang ? "true" : "false");
+    }
+
+    if (lastData && document.body.classList.contains("done")) {
+      lastData.lang = lang;
+      renderSummary(lastData);
+    }
+  }
+
+  function detect() {
+    var param = null;
+    try {
+      var q = new URLSearchParams(window.location.search);
+      param = q.get("lang") || q.get("l");
+    } catch (e) { param = null; }
+    if (param && I18N[param]) { return { lang: param, fromUrl: true }; }
+    try {
+      var saved = window.localStorage.getItem(STORE_KEY);
+      if (saved && I18N[saved]) { return { lang: saved, fromUrl: false }; }
+    } catch (e2) { /* storage may be unavailable */ }
+    var nav = (navigator.languages && navigator.languages[0]) || navigator.language || "en";
+    var l = String(nav).toLowerCase();
+    if (l.indexOf("ko") === 0) { return { lang: "ko", fromUrl: false }; }
+    if (l.indexOf("ja") === 0) { return { lang: "ja", fromUrl: false }; }
+    if (l.indexOf("zh") === 0) { return { lang: "zh", fromUrl: false }; }
+    return { lang: "en", fromUrl: false };
+  }
+
+  /* ---------- checkbox / radio visuals ---------- */
+
+  function syncStyles() {
+    var labels = document.querySelectorAll(".check, .seg");
+    for (var i = 0; i < labels.length; i++) {
+      var input = labels[i].querySelector("input");
+      if (!input) { continue; }
+      if (input.checked) { labels[i].classList.add("is-on"); }
+      else { labels[i].classList.remove("is-on"); }
+    }
+  }
+
+  /* ---------- form ---------- */
+
+  function values(name) {
+    var list = document.querySelectorAll('input[name="' + name + '"]:checked');
+    var out = [];
+    for (var i = 0; i < list.length; i++) { out.push(list[i].value); }
+    return out;
+  }
+
+  function collect() {
+    return {
+      name: $("name").value.trim(),
+      contact: $("contact").value.trim(),
+      visit: $("visit").value.trim(),
+      origin: $("origin").value.trim(),
+      concerns: values("concern"),
+      intensity: (document.querySelector('input[name="intensity"]:checked') || {}).value || "",
+      health: values("health"),
+      memo: $("memo").value.trim(),
+      lang: lang
+    };
+  }
+
+  function joined(arr, map) {
+    var out = [];
+    for (var i = 0; i < arr.length; i++) {
+      if (map[arr[i]]) { out.push(map[arr[i]]); }
+    }
+    return out.join(" / ");
+  }
+
+  function joinedAlt(arr, map) {
+    var out = [];
+    for (var i = 0; i < arr.length; i++) {
+      if (map[arr[i]]) { out.push(map[arr[i]]); }
+    }
+    return out.join(" · ");
+  }
+
+  /* ---------- summary ---------- */
+
+  function summaryRows(d) {
+    var dict = I18N[d.lang] || I18N.en;
+    var rows = [];
+    var bilingual = d.lang !== "ko";
+
+    function add(koLabel, altLabel, koValue, altValue, raw) {
+      if (!koValue) { return; }
+      rows.push({
+        label: koLabel,
+        alt: bilingual ? altLabel : "",
+        value: koValue,
+        valueAlt: (bilingual && altValue && altValue !== koValue) ? altValue : "",
+        raw: !!raw
+      });
+    }
+
+    add(KO.rows.name, dict.rows.name, d.name, d.name, true);
+    add(KO.rows.contact, dict.rows.contact, d.contact, d.contact, true);
+    add(KO.rows.visit, dict.rows.visit, d.visit, d.visit, true);
+    add(KO.rows.origin, dict.rows.origin, d.origin, d.origin, true);
+
+    if (d.concerns.length) {
+      add(KO.rows.concern, dict.rows.concern,
+        joined(d.concerns, KO.concerns),
+        joinedAlt(d.concerns, dict.concerns));
+    }
+
+    if (d.intensity) {
+      add(KO.rows.intensity, dict.rows.intensity,
+        KO.intensity[d.intensity] || d.intensity,
+        dict.intensity[d.intensity] || d.intensity);
+    }
+
+    var healthKo = joined(d.health, KO.health);
+    if (healthKo) {
+      add(KO.rows.health, dict.rows.health, healthKo, joinedAlt(d.health, dict.health));
+    }
+
+    add(KO.rows.memo, dict.rows.memo, d.memo, "", true);
+    add(KO.rows.lang, dict.rows.lang, dict.langName, "", true);
+
+    return rows;
+  }
+
+  function renderSummary(d) {
+    var dict = I18N[d.lang] || I18N.en;
+    var rows = summaryRows(d);
+    var html = "";
+
+    html += '<div class="summary-head">' +
+      '<span class="summary-brand">' + esc(dict.sumBrand) + "</span>" +
+      '<h3 class="summary-title">' + esc(dict.sumTitle) + "</h3>" +
+      '<div class="summary-rule" aria-hidden="true"></div>' +
+      "</div>";
+
+    for (var i = 0; i < rows.length; i++) {
+      var r = rows[i];
+      html += '<div class="sum-row">' +
+        '<div class="sum-label">' + esc(r.label) +
+        (r.alt ? '<span class="sum-label-alt">' + esc(r.alt) + "</span>" : "") +
+        "</div>" +
+        '<div class="sum-value">' + (r.raw ? esc(r.value) : esc(r.value)) +
+        (r.valueAlt ? '<span class="sum-alt">' + esc(r.valueAlt) + "</span>" : "") +
+        "</div></div>";
+    }
+
+    html += '<p class="sum-foot">' + esc(dict.sumFoot) + "<br>" + esc(dict.memoNote) + "</p>";
+
+    $("summary").innerHTML = html;
+  }
+
+  function summaryText(d) {
+    var dict = I18N[d.lang] || I18N.en;
+    var rows = summaryRows(d);
+    var lines = ["[라뷰티스튜디오 사전상담지]"];
+    for (var i = 0; i < rows.length; i++) {
+      var v = rows[i].value.replace(/\n/g, " ");
+      lines.push("· " + rows[i].label + ": " + v);
+    }
+    return lines.join("\n");
+  }
+
+  /* ---------- clipboard ---------- */
+
+  function legacyCopy(text) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      ta.style.left = "0";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function copyText(text, cb) {
+    var settled = false;
+    function finish(ok) {
+      if (settled) { return; }
+      settled = true;
+      cb(ok);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      try {
+        navigator.clipboard.writeText(text).then(function () {
+          finish(true);
+        }, function () {
+          finish(legacyCopy(text));
+        });
+        return;
+      } catch (e) { /* fall through */ }
+    }
+    finish(legacyCopy(text));
+  }
+
+  function toast(msg) {
+    var el = $("toast");
+    el.textContent = msg;
+    el.classList.add("show");
+    if (toastTimer) { clearTimeout(toastTimer); }
+    toastTimer = setTimeout(function () { el.classList.remove("show"); }, 3600);
+  }
+
+  /* ---------- events ---------- */
+
+  $("langSwitch").addEventListener("click", function (ev) {
+    var btn = ev.target.closest ? ev.target.closest("button[data-lang]") : null;
+    if (!btn) { return; }
+    var next = btn.getAttribute("data-lang");
+    try { window.localStorage.setItem(STORE_KEY, next); } catch (e) { /* ignore */ }
+    applyLang(next);
+  });
+
+  ["concernList", "intensityGroup", "healthList"].forEach(function (id) {
+    $(id).addEventListener("change", function (ev) {
+      if (id === "healthList") {
+        var target = ev.target;
+        if (target.value === "none" && target.checked) {
+          var others = document.querySelectorAll('#healthList input[name="health"]');
+          for (var i = 0; i < others.length; i++) {
+            if (others[i] !== target) { others[i].checked = false; }
+          }
+        } else if (target.value !== "none") {
+          var none = document.querySelector('#healthList input[value="none"]');
+          if (target.checked && none) { none.checked = false; }
+        }
+      }
+      syncStyles();
+    });
+  });
+
+  $("consultForm").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var nameField = $("nameField");
+    if (!$("name").value.trim()) {
+      nameField.classList.add("has-error");
+      $("name").focus();
+      return;
+    }
+    nameField.classList.remove("has-error");
+
+    lastData = collect();
+    renderSummary(lastData);
+    document.body.classList.add("done");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  $("name").addEventListener("input", function () {
+    if ($("name").value.trim()) { $("nameField").classList.remove("has-error"); }
+  });
+
+  $("copyBtn").addEventListener("click", function () {
+    if (!lastData) { return; }
+    var text = summaryText(lastData);
+    var dict = t();
+    copyText(text, function (ok) {
+      toast(ok ? dict.toastCopied : dict.toastFail);
+    });
+  });
+
+  $("igBtn").addEventListener("click", function () {
+    if (!lastData) { return; }
+    var text = summaryText(lastData);
+    var dict = t();
+    copyText(text, function (ok) {
+      if (!ok) { toast(dict.toastFail); }
+    });
+    var win = window.open(IG_URL, "_blank");
+    if (win) {
+      try { win.opener = null; } catch (e) { /* ignore */ }
+    } else {
+      window.location.href = IG_URL;
+      return;
+    }
+    toast(dict.toastCopiedDM);
+  });
+
+  $("editBtn").addEventListener("click", function () {
+    document.body.classList.remove("done");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  /* ---------- init ---------- */
+
+  var start = detect();
+  applyLang(start.lang);
+  syncStyles();
+  if (start.fromUrl) {
+    try { window.localStorage.setItem(STORE_KEY, start.lang); } catch (e) { /* ignore */ }
+  }
+})();
+</script>
+</body>
+</html>

@@ -130,6 +130,12 @@
   }
   .btn.primary:hover{background:var(--accent-deep);border-color:var(--accent-deep)}
   .btn.primary .arrow{opacity:.75}
+  .btn.highlight{
+    background:var(--tint);
+    border-color:rgba(168,114,72,.42);
+  }
+  .btn.highlight:hover{border-color:var(--accent);background:#F2E7DA}
+  .btn.highlight .arrow{opacity:.55;color:var(--accent)}
   .intro{
     margin:22px 4px 0;
     text-align:center;
@@ -335,7 +341,8 @@
     instagram: "https://www.instagram.com/labeauty.studio_lb/",
     blog: "https://blog.naver.com/labeauty_studio",
     map: "https://map.naver.com/p/search/%EB%9D%BC%EB%B7%B0%ED%8B%B0%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4",
-    mapPath: "https://map.naver.com/p/search/%EB%9D%BC%EB%B7%B0%ED%8B%B0%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4"
+    mapPath: "https://map.naver.com/p/search/%EB%9D%BC%EB%B7%B0%ED%8B%B0%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4",
+    consult: "./consult.html"
   };
 
   function facial(opt) {
@@ -352,6 +359,7 @@
       intro: "분당 미금의 1:1 프라이빗 에스테틱. 2016년부터 탈라(프랑스)와 디에고 달라팔마(이탈리아)로 얼굴과 바디를 관리합니다.",
       actions: [
         { icon: "calendar", label: "네이버 예약하기", href: LINKS.naver, primary: true },
+        { icon: "clipboard", label: "사전상담지 작성", href: LINKS.consult + "?lang=ko", highlight: true },
         { icon: "instagram", label: "인스타그램 DM 문의", href: LINKS.instagram },
         { icon: "pen", label: "라뷰티 블로그", href: LINKS.blog },
         { icon: "pin", label: "네이버 지도 길찾기", href: LINKS.map }
@@ -393,6 +401,7 @@
       intro: "A private 1:1 aesthetic studio in Migeum, Bundang. Since 2016, we care for face and body with THALAC (France) and Diego dalla Palma (Italy).",
       actions: [
         { icon: "instagram", label: "Book via Instagram DM (@labeauty.studio_lb)", href: LINKS.instagram, primary: true },
+        { icon: "clipboard", label: "Pre-Visit Consultation", href: LINKS.consult + "?lang=en", highlight: true },
         { icon: "pin", label: "Naver Map", href: LINKS.map },
         { icon: "pen", label: "Blog Guide", href: LINKS.blog }
       ],
@@ -433,6 +442,7 @@
       intro: "盆唐・ミグムの1:1プライベートエステティック。2016年より、THALAC(フランス)とDiego dalla Palma(イタリア)でフェイシャルとボディのケアを行っています。",
       actions: [
         { icon: "instagram", label: "Instagram DMで予約 (@labeauty.studio_lb)", href: LINKS.instagram, primary: true },
+        { icon: "clipboard", label: "事前カウンセリングシート", href: LINKS.consult + "?lang=ja", highlight: true },
         { icon: "pin", label: "Naver マップ", href: LINKS.map },
         { icon: "pen", label: "ブログガイド", href: LINKS.blog }
       ],
@@ -473,6 +483,7 @@
       intro: "位于城南市盆唐区美金站附近的1:1私人美容工作室。自2016年起，以THALAC（法国）与Diego dalla Palma（意大利）护理面部与身体。",
       actions: [
         { icon: "instagram", label: "Instagram DM 预约 (@labeauty.studio_lb)", href: LINKS.instagram, primary: true },
+        { icon: "clipboard", label: "到店前咨询表", href: LINKS.consult + "?lang=zh", highlight: true },
         { icon: "pin", label: "Naver 地图", href: LINKS.map },
         { icon: "pen", label: "博客指南", href: LINKS.blog }
       ],
@@ -514,7 +525,8 @@
     calendar: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"></rect><path d="M3.5 9.5h17M8 3.5v3M16 3.5v3"></path><path d="M8 13.5h2M14 13.5h2M8 17h2M14 17h2"></path></svg>',
     instagram: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"></circle></svg>',
     pen: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4.2L6.2 14l9.6-9.6a1.6 1.6 0 0 1 2.3 0l1.5 1.5a1.6 1.6 0 0 1 0 2.3L10 17.8l-1.8 1.2L4 20z"></path><path d="M14.5 5.8l3.7 3.7"></path></svg>',
-    pin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6.5-6.2 6.5-11a6.5 6.5 0 1 0-13 0C5.5 14.8 12 21 12 21z"></path><circle cx="12" cy="10" r="2.4"></circle></svg>'
+    pin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6.5-6.2 6.5-11a6.5 6.5 0 1 0-13 0C5.5 14.8 12 21 12 21z"></path><circle cx="12" cy="10" r="2.4"></circle></svg>',
+    clipboard: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4.5h6v2H9z"></path><path d="M15 5.5h2.5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1v-13a1 1 0 0 1 1-1H9"></path><path d="M8.5 11h7M8.5 14.5h7M8.5 18h4"></path></svg>'
   };
 
   function esc(s) {
@@ -555,7 +567,9 @@
     html += '<section class="actions">';
     for (var i = 0; i < t.actions.length; i++) {
       var a = t.actions[i];
-      html += '<a class="btn' + (a.primary ? " primary" : "") + '" href="' + esc(a.href) + '" target="_blank" rel="noopener noreferrer">' +
+      var internal = a.href.indexOf("./") === 0;
+      html += '<a class="btn' + (a.primary ? " primary" : (a.highlight ? " highlight" : "")) + '" href="' + esc(a.href) + '"' +
+        (internal ? "" : ' target="_blank" rel="noopener noreferrer"') + '>' +
         ICONS[a.icon] +
         '<span class="label">' + esc(a.label) + "</span>" +
         '<span class="arrow" aria-hidden="true">↗</span>' +
