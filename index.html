@@ -572,7 +572,7 @@
         (internal ? "" : ' target="_blank" rel="noopener noreferrer"') + '>' +
         ICONS[a.icon] +
         '<span class="label">' + esc(a.label) + "</span>" +
-        '<span class="arrow" aria-hidden="true">↗</span>' +
+        '<span class="arrow" aria-hidden="true">' + (internal ? "\u203A" : "\u2197") + "</span>" +
         "</a>";
     }
     html += "</section>";
