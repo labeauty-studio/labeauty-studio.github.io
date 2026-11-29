@@ -38,6 +38,7 @@
     letter-spacing:.01em;
     overflow-wrap:break-word;
   }
+  html[lang="ko"] body{word-break:keep-all}
   .page{
     max-width:600px;
     margin:0 auto;
@@ -309,6 +310,7 @@
   /* ---------- result ---------- */
   .result{display:none}
   body.done .form-wrap{display:none}
+  body.done .lead{display:none}
   body.done .result{display:block;animation:fade .3s ease both}
   .result-head{text-align:center;padding:6px 0 0}
   .result-check{
@@ -417,6 +419,7 @@
     color:var(--muted);
     text-align:center;
   }
+  .sum-foot span{display:block}
   .result-actions{display:flex;flex-direction:column;gap:9px;margin-top:16px}
   .btn{
     display:flex;
@@ -564,7 +567,7 @@
   </div>
 
   <main id="content">
-    <p class="lead" data-i18n="lead">방문 전에 미리 알려주시면, 맞춤으로 준비해 두겠습니다. 1분이면 충분해요.</p>
+    <p class="lead" data-i18n="lead">방문 전에 미리 알려주시면, 손님께 맞춰 준비해 두겠습니다. 1분이면 충분해요.</p>
 
     <div class="form-wrap" id="formWrap">
       <form id="consultForm" novalidate>
@@ -753,7 +756,7 @@
     ko: {
       docTitle: "사전상담지 | LA BEAUTY STUDIO",
       subline: "Pre-Visit Consultation",
-      lead: "방문 전에 미리 알려주시면, 맞춤으로 준비해 두겠습니다. 1분이면 충분해요.",
+      lead: "방문 전에 미리 알려주시면, 손님께 맞춰 준비해 두겠습니다. 1분이면 충분해요.",
       s1: "기본 정보",
       s2: "국적 · 선호 언어",
       s3: "오늘 가장 신경 쓰이는 고민",
@@ -1247,7 +1250,7 @@
         "</div></div>";
     }
 
-    html += '<p class="sum-foot">' + esc(dict.sumFoot) + "<br>" + esc(dict.memoNote) + "</p>";
+    html += '<p class="sum-foot"><span>' + esc(dict.sumFoot) + "</span><span>" + esc(dict.memoNote) + "</span></p>";
 
     $("summary").innerHTML = html;
   }
